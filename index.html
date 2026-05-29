@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Shopping Cart System</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f4f4f4;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .product {
+            background: white;
+            padding: 15px;
+            margin: 10px auto;
+            width: 250px;
+            border-radius: 10px;
+            box-shadow: 0 0 5px gray;
+        }
+
+        button {
+            background-color: blue;
+            color: white;
+            border: none;
+            padding: 10px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: rgb(8, 78, 208);
+        }
+
+        h2 {
+            color: green;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Online Store</h1>
+
+    <div class="product">
+        <h3>Book</h3>
+        <p>Price: 100 rwf</p>
+        <button onclick="addItem(10)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <h3>Bag</h3>
+        <p>Price: 200 rwf</p>
+        <button onclick="addItem(20)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <h3>Shoes</h3>
+        <p>Price: 25000 rwf</p>
+        <button onclick="addItem(30)">Add to Cart</button>
+    </div>
+
+    <h2>Total Price: $<span id="total">0</span></h2>
+
+    <script>
+        let total = 0;
+
+        function addItem(price) {
+            total += price;
+            document.getElementById("total").innerHTML = total;
+        }
+    </script>
+
+</body>
+</html>
